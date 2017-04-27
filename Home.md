@@ -12,12 +12,12 @@ Navrhli sme generovanie 6 snímok tvárí ktorými sú:
 1. Natočenie obrázka
 1. Prekrytie dvoch tvári
 
-### Aplikovať gauss filter
-### Aplikovať salt-peper filter
-### Pridanie brady
-### Pridanie okuliarov
-### Natočenie obrázka
-### Prekrytie dvoch tvári
+#### Aplikovať gauss filter
+#### Aplikovať salt-peper filter
+#### Pridanie brady
+#### Pridanie okuliarov
+#### Natočenie obrázka
+#### Prekrytie dvoch tvári
 ## Prerekvizity
 
 ## Download
