@@ -28,7 +28,7 @@ Navrhli sme generovanie týchto snímok tvárí:
 <img src="https://github.com/permmo/Generate-images/blob/master/Images/otocenie.png" width="500">
 
 #### Prekrytie dvoch tvári
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/gauss.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/prekrytie.png" width="500">
 
 ## Prerekvizity
 **OpenCv 3.1.0** <br/>
