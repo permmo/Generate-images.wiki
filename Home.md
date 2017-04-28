@@ -2,7 +2,7 @@
 Vitajte na stránke wiki pre bakalársky projekt Generovanie syntetických obrazov tvárí. 
 
 ## O čom je téma?
-Téma sa zoberá generovaním nových obrazov tvári, ktoré sa využívajú pri jednom z riešení problému jednej snímky. Problém jednej snímky je z oblasti biometrie, konkrétne detekcie tváre.
+Téma sa zaoberá generovaním nových obrazov tvári, ktoré sa využívajú pri jednom z riešení problému jednej snímky. Problém jednej snímky je z oblasti biometrie, konkrétne detekcie tváre.
 ## Naimplementované riešenia
 Navrhli sme generovanie týchto snímok tvárí:
 1. Aplikovanie gauss filter
