@@ -31,7 +31,7 @@ Navrhli sme generovanie týchto snímok tvárí:
 <img src="https://github.com/permmo/Generate-images/blob/master/Images/gauss.png" width="500">
 
 ## Prerekvizity
-**OpenCv 3.1.0**
+**OpenCv 3.1.0** <br/>
 **Python 2.7**
 
 ## Download
