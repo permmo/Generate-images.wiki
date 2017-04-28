@@ -1,5 +1,5 @@
 # Vitajte na wiki!
-Vitajte na stránke wiki pre bakalársky projekt Generovanie syntetických obrazov tvárí. :sunglasses:
+Vitajte na stránke wiki pre bakalársky projekt Generovanie syntetických obrazov tvárí. 
 
 ## O čom je téma?
 Téma sa zoberá generovaním nových obrazov tvári, ktoré sa využívajú pri jednom z riešení problému jednej snímky. Problém jednej snímky je z oblasti biometrie, konkrétne detekcie tváre.
@@ -46,16 +46,45 @@ cd "C:\Users\Matus Lukac\Documents\Python\Project\Bakalarka\Scripts"
 #### Povienné parametre
 ```
 --filter
+```
+Zvolte čislo filtra ktorý sa ma aplikovať: <br/>
+1. <br/>
+2. <br/>
+3. <br/>
+4. <br/>
+5. <br/>
+6. <br/>
+___
+```
 --infile
+```
+Zadaje cestu k priečinku, s ktorého sa budú čerpať obrázky. <br/>
+___
+```
 --outfile
 ```
+Zadaje cestu k priečinku, do ktorého sa budú zapisovať výsledky.
 #### Nepovienné parametre
 ```
 --uhol
+```
+Voliteľný pri filtry **4**, týmto parametrom zvolíme uhol otočenia, defaultna hodnota je **60** stupňov.
+___
+```
 --gauss
+```
+Voliteľný pri filtry **2**, týmto parametrom zvolíme použitú maticu pri gaussovom filtry, defaultna hodnota je **99**. Pozor čislo musí byť nepárne.
+___
+```
 --saltpepper
+```
+Voliteľný pri filtry **3**, týmto parametrom zvolíme hustotu salt-pepper filtra, defaultna hodnota je **5** tzn. 5%. 
+___
+```
 --prekrytie
 ```
+Voliteľný pri filtry **6**, týmto parametrom zvolíme percentuálne prekrytie, defaultna hodnota je **50** tzn. 50%. 
+
 **Help**
 ```
 main.py -h
