@@ -31,6 +31,8 @@ Navrhli sme generovanie týchto snímok tvárí:
 <img src="https://github.com/permmo/Generate-images/blob/master/Images/gauss.png" width="500">
 
 ## Prerekvizity
+**OpenCv 3.1.0**
+**Python 2.7**
 
 ## Download
 Stiahnuť program môžete [tu](https://github.com/permmo/Generate-images/zipball/master):<br/>
@@ -48,12 +50,12 @@ cd "C:\Users\Matus Lukac\Documents\Python\Project\Bakalarka\Scripts"
 --filter
 ```
 Zvolte čislo filtra ktorý sa ma aplikovať: <br/>
-1. <br/>
-2. <br/>
-3. <br/>
-4. <br/>
-5. <br/>
-6. <br/>
+1. Pridanie brady <br/>
+2. Gaussov filter <br/>
+3. Salt-pepper filter <br/>
+4. Otočenie <br/>
+5. Pridanie okuliarov <br/>
+6. Prekrytie obrázkov<br/>
 ___
 ```
 --infile
