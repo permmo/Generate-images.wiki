@@ -45,7 +45,7 @@ Choďte do prienčinka Scripts v stiahnutom priečinku.
 ```
 cd "C:\Users\Matus Lukac\Documents\Python\Project\Bakalarka\Scripts"
 ```
-#### Povienné parametre
+#### Povinné parametre
 ```
 --filter
 ```
@@ -66,7 +66,7 @@ ___
 --outfile
 ```
 Zadaje cestu k priečinku, do ktorého sa budú zapisovať výsledky.
-#### Nepovienné parametre
+#### Nepovinné parametre
 ```
 --uhol
 ```
