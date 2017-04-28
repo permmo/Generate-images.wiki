@@ -13,7 +13,7 @@ Navrhli sme generovanie 6 snímok tvárí ktorými sú:
 1. Prekrytie dvoch tvári
 
 #### Aplikovanie gauss filter
-Prvým spôsobom je aplikovanie gaussovho filtra na snímku. Na obrázku môžeme vidieť príklad.
+Prvým spôsobom je aplikovanie gaussovho filtra na snímku. Na obrázku môžeme vidieť príklad. <br/>
 <img src="https://github.com/permmo/Generate-images/blob/master/Images/gauss.png" width="500">
 
 #### Aplikovanie salt-peper filter
