@@ -43,7 +43,7 @@ git clone https://github.com/permmo/Generate-images.git
 Program sa spúšta cez príkazoví riadok.
 Choďte do prienčinka Scripts v stiahnutom priečinku. 
 ```
-cd ""C:\adresar\kde\supython\skripty\Scripts""
+cd "C:\adresar\kde\supython\skripty\Scripts"
 ```
 #### Povinné parametre
 ```
