@@ -13,22 +13,22 @@ Navrhli sme generovanie týchto snímok tvárí:
 1. Prekrytie dvoch tvári
 
 #### Aplikovanie gauss filter
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/gauss.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/gauss.png" width="500">
 
 #### Aplikovanie salt-peper filter
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/saltpepper.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/saltpepper.png" width="500">
 
 #### Pridanie brady
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/Brada.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/Brada.png" width="500">
 
 #### Pridanie okuliarov
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/okuliare.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/okuliare.png" width="500">
 
 #### Natočenie obrázka
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/otocenie.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/otocenie.png" width="500">
 
 #### Prekrytie dvoch tvári
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/prekrytie.png" width="500">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/prekrytie.png" width="500">
 
 ## Prerekvizity
 **OpenCv 3.1.0** <br/>
@@ -97,7 +97,7 @@ main.py -h
 main.py -help
 ```
 Príklad výstupu:  
-<img src="https://github.com/permmo/Generate-images/blob/master/Images/priklad.png" width="600">
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/wiki/priklad.png" width="600">
 
 #### Pridanie brady
 ```
