@@ -34,6 +34,8 @@ Navrhli sme generovanie týchto snímok tvárí:
 **OpenCv 3.1.0** <br/>
 **Python 2.7**
 
+Návod pre Windows [tu](https://www.youtube.com/watch?v=3xAslL8htuQ)<br/>
+Návod pre Mac OS [tu](http://seeb0h.github.io/howto/howto-install-homebrew-python-opencv-osx-el-capitan/)
 ## Download
 Stiahnuť program môžete [tu](https://github.com/permmo/Generate-images/zipball/master):<br/>
 ```
@@ -94,6 +96,9 @@ main.py -h
 ```
 main.py -help
 ```
+Príklad výstupu:  
+<img src="https://github.com/permmo/Generate-images/blob/master/Images/priklad.png" width="600">
+
 #### Pridanie brady
 ```
 main.py --filter 1 
